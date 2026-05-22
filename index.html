@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PureOn — India's Solar Project Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-mark"><i class="ti ti-bolt"></i></div>
+      <span class="nav-logo-text">Pure<span>On</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="listings.html">Browse Projects</a></li>
+      <li><a href="seller.html">List a Project</a></li>
+      <li><a href="buyer.html" class="nav-cta">Register</a></li>
+    </ul>
+    <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+
+    <!-- LEFT: Copy -->
+    <div>
+      <div class="hero-pill"><i class="ti ti-bolt"></i>C&I &nbsp;·&nbsp; M&A</div>
+      <h1 class="hero-h1">India's Solar Project <em>Marketplace.</em></h1>
+      <p class="hero-p">Connect energy buyers with developers. Match sellers with investors.</p>
+      <p class="hero-sub">C&I power trading &nbsp;·&nbsp; M&A project acquisition</p>
+      <div class="hero-btns">
+        <a href="listings.html" class="btn btn-orange"><i class="ti ti-layout-grid"></i>Browse Projects</a>
+        <a href="seller.html" class="btn btn-ghost-light"><i class="ti ti-plus"></i>List My Project</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="hero-stat-n">XX</div><div class="hero-stat-l">Projects listed</div></div>
+        <div class="hero-stat"><div class="hero-stat-n">28</div><div class="hero-stat-l">States covered</div></div>
+        <div class="hero-stat"><div class="hero-stat-n">XX</div><div class="hero-stat-l">Deals closed</div></div>
+        <div class="hero-stat"><div class="hero-stat-n">XX MW</div><div class="hero-stat-l">Traded</div></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Dashboard -->
+    <div class="hero-dashboard fu">
+      <div class="dashboard-header">
+        <span class="dashboard-title">Browse Projects — Live Dashboard</span>
+        <span class="dashboard-live"><span class="dashboard-live-dot"></span>Live</span>
+      </div>
+      <div class="dashboard-body">
+        <div class="dashboard-summary">
+          <div class="dash-stat"><div class="dash-stat-n">XX</div><div class="dash-stat-l">Total Projects</div></div>
+          <div class="dash-stat"><div class="dash-stat-n">XX</div><div class="dash-stat-l">C&I Listings</div></div>
+          <div class="dash-stat"><div class="dash-stat-n">XX</div><div class="dash-stat-l">M&A Assets</div></div>
+        </div>
+        <div class="dashboard-label">Breakdown by category</div>
+        <div class="dashboard-rows">
+          <div class="dashboard-row">
+            <div class="dashboard-row-left">
+              <span class="dashboard-row-dot dot-ci"></span>
+              <span class="dashboard-row-name">C&I — Open Access PPAs</span>
+            </div>
+            <div class="dashboard-row-right">
+              <span class="dashboard-row-count">XX projects</span>
+              <span class="dashboard-row-tag tag-ci">C&I</span>
+            </div>
+          </div>
+          <div class="dashboard-row">
+            <div class="dashboard-row-left">
+              <span class="dashboard-row-dot dot-ci"></span>
+              <span class="dashboard-row-name">C&I — Captive and Group Captive</span>
+            </div>
+            <div class="dashboard-row-right">
+              <span class="dashboard-row-count">XX projects</span>
+              <span class="dashboard-row-tag tag-ci">C&I</span>
+            </div>
+          </div>
+          <div class="dashboard-row">
+            <div class="dashboard-row-left">
+              <span class="dashboard-row-dot dot-kusum"></span>
+              <span class="dashboard-row-name">M&A — PM-KUSUM Projects</span>
+            </div>
+            <div class="dashboard-row-right">
+              <span class="dashboard-row-count">XX projects</span>
+              <span class="dashboard-row-tag tag-ma">M&A</span>
+            </div>
+          </div>
+          <div class="dashboard-row">
+            <div class="dashboard-row-left">
+              <span class="dashboard-row-dot dot-ma"></span>
+              <span class="dashboard-row-name">M&A — SECI and State Tenders</span>
+            </div>
+            <div class="dashboard-row-right">
+              <span class="dashboard-row-count">XX projects</span>
+              <span class="dashboard-row-tag tag-ma">M&A</span>
+            </div>
+          </div>
+          <div class="dashboard-row">
+            <div class="dashboard-row-left">
+              <span class="dashboard-row-dot dot-oa"></span>
+              <span class="dashboard-row-name">M&A — Operating Assets</span>
+            </div>
+            <div class="dashboard-row-right">
+              <span class="dashboard-row-count">XX projects</span>
+              <span class="dashboard-row-tag tag-ma">M&A</span>
+            </div>
+          </div>
+        </div>
+        <a href="listings.html" class="dashboard-cta"><i class="ti ti-layout-grid" style="font-size:13px;margin-right:4px;"></i>Browse All Projects</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TWO USE CASES -->
+<section class="section section-white">
+  <div class="container">
+    <span class="sec-label fu">What PureOn does</span>
+    <h2 class="sec-title fu">Two marketplaces. <em>One platform.</em></h2>
+    <p class="sec-sub fu">Whether you need clean energy for your business or want to buy and sell solar assets — PureOn connects the right parties.</p>
+    <div class="uc-grid">
+
+      <div class="uc-card uc-card-ci fu">
+        <div class="uc-top">
+          <span class="uc-badge"><i class="ti ti-plug" style="font-size:9px;margin-right:3px;"></i>C&I Marketplace</span>
+          <h2 class="uc-h">Buy and sell power.<br><em>Connect with developers.</em></h2>
+          <p class="uc-p">Corporates and industrial buyers find vetted solar developers to procure clean energy through PPAs, open access and captive structures. Developers list their supply capacity and connect with serious energy buyers.</p>
+          <a href="listings.html" class="uc-btn"><i class="ti ti-arrow-right" style="font-size:12px;"></i>Find Energy Supply</a>
+        </div>
+        <div class="uc-body">
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-plug"></i></div>
+            <div>
+              <div class="uc-row-title">Open Access PPAs</div>
+              <div class="uc-row-sub">Long-term power purchase agreements at competitive tariffs.</div>
+            </div>
+          </div>
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-building-factory"></i></div>
+            <div>
+              <div class="uc-row-title">Captive and Group Captive</div>
+              <div class="uc-row-sub">Dedicated solar capacity for industrial consumers.</div>
+            </div>
+          </div>
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-chart-line"></i></div>
+            <div>
+              <div class="uc-row-title">Tariff intelligence</div>
+              <div class="uc-row-sub">Real-time DISCOM cost data to benchmark your energy deal.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="uc-card uc-card-ma fu">
+        <div class="uc-top">
+          <span class="uc-badge"><i class="ti ti-arrows-exchange" style="font-size:9px;margin-right:3px;"></i>M&A Marketplace</span>
+          <h2 class="uc-h">Acquire solar projects.<br><em>Meet investors and buyers.</em></h2>
+          <p class="uc-p">Solar developers, IPPs and EPC companies buy and sell project rights, operating assets and development pipelines. Investors find government-backed projects ready to acquire — without going through tendering.</p>
+          <a href="listings.html" class="uc-btn"><i class="ti ti-arrow-right" style="font-size:12px;"></i>Browse Assets</a>
+        </div>
+        <div class="uc-body">
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-file-certificate"></i></div>
+            <div>
+              <div class="uc-row-title">Government tender projects</div>
+              <div class="uc-row-sub">PM-KUSUM, SECI, NTPC and state tender allocations for sale.</div>
+            </div>
+          </div>
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-solar-panel"></i></div>
+            <div>
+              <div class="uc-row-title">Operating asset sales</div>
+              <div class="uc-row-sub">Brownfield solar plants with existing PPAs and cash flows.</div>
+            </div>
+          </div>
+          <div class="uc-row">
+            <div class="uc-icon"><i class="ti ti-trending-up"></i></div>
+            <div>
+              <div class="uc-row-title">Pipeline acquisitions</div>
+              <div class="uc-row-sub">Early-stage projects with land, connectivity and approvals.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-off">
+  <div class="container">
+    <span class="sec-label fu">The process</span>
+    <h2 class="sec-title fu">How PureOn works</h2>
+    <p class="sec-sub fu">Five steps from listing to deal closure — same flow for both C&I and M&A.</p>
+    <div class="steps-grid fu">
+      <div class="step-cell"><div class="step-num">1</div><h4>List or Browse</h4><p>Sellers upload details. Buyers browse verified listings.</p></div>
+      <div class="step-cell"><div class="step-num">2</div><h4>Register to See More</h4><p>Register once. Access exact details across all listings.</p></div>
+      <div class="step-cell"><div class="step-num">3</div><h4>Express Interest</h4><p>Found a project? Express interest in one click.</p></div>
+      <div class="step-cell"><div class="step-num">4</div><h4>Sign NDA</h4><p>Identity and documents unlock after both parties sign.</p></div>
+      <div class="step-cell" style="border-right:none;"><div class="step-num">5</div><h4>Close the Deal</h4><p>PureOn supports you from first contact to final agreement.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU SEE — LISTINGS PREVIEW + ACCESS TABLE -->
+<section class="section section-white">
+  <div class="container">
+    <span class="sec-label fu">Sample listings</span>
+    <h2 class="sec-title fu">What you see — and when</h2>
+    <p class="sec-sub fu">Browse freely. Register once to unlock full details. Seller identity releases only after NDA.</p>
+
+    <div class="cards-demo fu">
+
+      <!-- GUEST CARD -->
+      <div>
+        <span class="cards-col-label lbl-guest"><i class="ti ti-eye-off" style="font-size:9px;margin-right:3px;"></i>Guest view</span>
+        <div class="pcard">
+          <div class="pc-top"><span class="pc-badge badge-kusum">PM-KUSUM · M&A</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+          <div class="pc-body">
+            <div class="pc-loc">Maharashtra</div>
+            <div class="pc-sub">Component C · MSEDCL</div>
+            <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">LOA Received</span></div>
+            <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">10 – 50 MW</span></div>
+            <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+            <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+            <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+          </div>
+          <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button></div>
+        </div>
+      </div>
+
+      <!-- REGISTERED CARD -->
+      <div>
+        <span class="cards-col-label lbl-reg"><i class="ti ti-eye" style="font-size:9px;margin-right:3px;"></i>Registered view</span>
+        <div class="pcard">
+          <div class="pc-top"><span class="pc-badge badge-ci">C&I Procurement</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+          <div class="pc-body">
+            <div class="pc-loc">Rajasthan</div>
+            <div class="pc-sub">Open Access · Group Captive</div>
+            <div class="pc-row"><span class="pc-key">Capacity available</span><span class="pc-val">24 MW</span></div>
+            <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-val">₹3.14 / kWh</span></div>
+            <div class="pc-row"><span class="pc-key">PPA tenor</span><span class="pc-val">25 years</span></div>
+            <div class="pc-row"><span class="pc-key">COD</span><span class="pc-val">Q4 2025</span></div>
+            <div class="pc-row"><span class="pc-key">Developer identity</span><span class="pc-nda"><i class="ti ti-lock" style="font-size:9px;"></i> After NDA</span></div>
+          </div>
+          <div class="pc-footer"><button class="pc-cta pc-cta-blue">Express Interest</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+        </div>
+      </div>
+
+      <!-- POST NDA CARD -->
+      <div>
+        <span class="cards-col-label lbl-nda"><i class="ti ti-file-check" style="font-size:9px;margin-right:3px;"></i>Post NDA view</span>
+        <div class="pcard">
+          <div class="pc-top"><span class="pc-badge badge-ma">M&A Asset</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+          <div class="pc-body">
+            <div class="pc-loc">Gujarat</div>
+            <div class="pc-sub">SECI · Operating Asset</div>
+            <div class="pc-row"><span class="pc-key">Capacity</span><span class="pc-val">100 MW</span></div>
+            <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-val">₹2.87 / kWh</span></div>
+            <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-val">Govt, Acquired</span></div>
+            <div class="pc-row"><span class="pc-key">Seller</span><span class="pc-val">ABC Energy Pvt Ltd</span></div>
+            <div class="pc-row"><span class="pc-key">Asking price</span><span class="pc-val">₹4.2 Cr / MW</span></div>
+          </div>
+          <div class="pc-footer"><button class="pc-cta pc-cta-blue">Express Interest</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FULL ACCESS TABLE (from buyer.html) -->
+    <div class="vis-table-wrap fu" style="margin-top:36px;">
+      <table class="vis-table">
+        <thead>
+          <tr>
+            <th style="width:42%">Project Detail</th>
+            <th>Guest</th>
+            <th>Registered</th>
+            <th>Post NDA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="sec-row"><td colspan="4">Visible to everyone — free to browse</td></tr>
+          <tr><td>Project Type</td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Mechanism (PM-KUSUM / Open Access / SECI etc.)</td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>State</td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Stage (LOA / PPA / Land Acquired etc.)</td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Size Range (e.g. 10 to 50 MW)</td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr class="sec-row"><td colspan="4">After registration — one-time fee</td></tr>
+          <tr><td>Exact Capacity (MW)</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Tariff (₹/kWh)</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>LOI / LOA Date</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Land Status</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Grid Status</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr class="sec-row"><td colspan="4">After NDA only — full disclosure</td></tr>
+          <tr><td>Seller Identity and Company</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Exact Project Location</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Documents (LOI / LOA / PPA)</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Asking Price</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td></tr>
+          <tr><td>Contact Details</td><td><span class="vis-cross">Locked</span></td><td><span class="vis-cross">Locked</span></td><td><span class="vis-tick">✓</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="text-align:center;margin-top:24px;">
+      <a href="listings.html" class="btn btn-outline">View all projects <i class="ti ti-arrow-right" style="font-size:12px;"></i></a>
+    </p>
+  </div>
+</section>
+
+<!-- WHY PUREON -->
+<section class="section section-navy">
+  <div class="container">
+    <span class="sec-label-light fu">Why PureOn</span>
+    <h2 class="sec-title-light fu">Built differently</h2>
+    <p class="sec-sub-light fu">Not a broker. Not a directory. A full-service marketplace with verification at every step.</p>
+    <div class="why-grid fu">
+      <div class="why-cell"><div class="why-num">01</div><h4>Verified before listed</h4><p>Every project is document-checked before going live.</p></div>
+      <div class="why-cell"><div class="why-num">02</div><h4>Your identity is safe</h4><p>Seller name and location stay hidden until NDA is signed.</p></div>
+      <div class="why-cell"><div class="why-num">03</div><h4>Pan-India coverage</h4><p>Projects from all 28 states. Every major scheme.</p></div>
+      <div class="why-cell"><div class="why-num">04</div><h4>No brokers. No referrals.</h4><p>Direct connection between parties. Transparent process.</p></div>
+      <div class="why-cell"><div class="why-num">05</div><h4>Full deal support</h4><p>We do not just introduce. We support till the deal closes.</p></div>
+      <div class="why-cell"><div class="why-num">06</div><h4>Close faster</h4><p>Pre-screened parties. Ready documents. Structured process.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO USES PUREON -->
+<section class="section section-off">
+  <div class="container">
+    <span class="sec-label fu">Who uses PureOn</span>
+    <h2 class="sec-title fu">Built for both sides of every deal</h2>
+    <p class="sec-sub fu">Whether you need energy, hold an asset, or want to acquire — PureOn connects the right parties.</p>
+    <div class="who-grid">
+      <div class="who-card fu">
+        <div class="who-card-top">
+          <span class="who-card-title">Sellers and Developers</span>
+          <span class="who-tag who-tag-sellers">Supply Side</span>
+        </div>
+        <p class="who-card-desc">EPC companies, IPPs and developers with projects, assets or energy supply to offer.</p>
+        <ul class="who-list">
+          <li><i class="ti ti-arrow-up-right"></i>EPC companies with tender allocations to sell or transfer</li>
+          <li><i class="ti ti-arrow-up-right"></i>IPPs looking to flip operating assets or development rights</li>
+          <li><i class="ti ti-arrow-up-right"></i>Developers offering C&I open access or captive PPAs</li>
+          <li><i class="ti ti-arrow-up-right"></i>Companies with excess project pipeline to monetise</li>
+        </ul>
+        <a href="seller.html" class="btn btn-blue-pale" style="margin-top:16px;"><i class="ti ti-plus" style="font-size:12px;"></i>List a Project</a>
+      </div>
+      <div class="who-card fu">
+        <div class="who-card-top">
+          <span class="who-card-title">Buyers and Investors</span>
+          <span class="who-tag who-tag-buyers">Demand Side</span>
+        </div>
+        <p class="who-card-desc">Energy consumers, investors and funds looking to procure energy or acquire assets.</p>
+        <ul class="who-list">
+          <li><i class="ti ti-arrow-up-right"></i>C&I customers seeking long-term clean energy at low tariffs</li>
+          <li><i class="ti ti-arrow-up-right"></i>Investors acquiring government-backed project allocations</li>
+          <li><i class="ti ti-arrow-up-right"></i>IPPs and developers building their project portfolio</li>
+          <li><i class="ti ti-arrow-up-right"></i>Family offices and PE funds seeking stable RE assets</li>
+        </ul>
+        <a href="listings.html" class="btn btn-orange-pale" style="margin-top:16px;"><i class="ti ti-search" style="font-size:12px;"></i>Browse Projects</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <div class="cta-banner-inner">
+    <div>
+      <div class="cta-banner-title">Ready to buy, sell or procure energy?</div>
+      <div class="cta-banner-sub">No upfront charges. Verified listings. Full deal support.</div>
+    </div>
+    <div class="cta-banner-btns">
+      <a href="seller.html" class="btn btn-navy">List My Project</a>
+      <a href="listings.html" class="btn btn-ghost-dark">Browse Projects</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-logo">Pure<span>On</span></a>
+        <p class="footer-desc">India's solar project marketplace. C&I power trading and M&A project acquisition. Neutral platform.</p>
+      </div>
+      <div class="footer-col"><h5>Platform</h5><a href="#">C&I Marketplace</a><a href="#">M&A Marketplace</a><a href="seller.html">List a Project</a><a href="buyer.html">Register</a></div>
+      <div class="footer-col"><h5>Asset Types</h5><a href="#">PM-KUSUM</a><a href="#">Open Access</a><a href="#">SECI Tenders</a><a href="#">Operating Assets</a></div>
+      <div class="footer-col"><h5>Contact</h5><a href="mailto:info@pureon.in">info@pureon.in</a><a href="#">+91 XXXXX XXXXX</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 PureOn. All rights reserved.</span>
+      <span>info@pureon.in</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="regModal">
+  <div class="modal">
+    <button class="modal-x" onclick="closeModal()"><i class="ti ti-x"></i></button>
+    <div class="modal-icon"><i class="ti ti-lock"></i></div>
+    <p class="modal-title">Registered users only</p>
+    <p class="modal-body">PureOn is free to browse. Register once to access full project details across all listings.</p>
+    <div class="modal-btns">
+      <a href="buyer.html" class="modal-btn modal-btn-blue">Register as Buyer</a>
+      <a href="seller.html" class="modal-btn modal-btn-outline">Register as Seller</a>
+    </div>
+    <p class="modal-login">Already registered? <a href="#">Log In</a></p>
+  </div>
+</div>
+
+<script>
+function openModal() { document.getElementById('regModal').classList.add('open'); }
+function closeModal() { document.getElementById('regModal').classList.remove('open'); }
+document.getElementById('regModal').addEventListener('click', function(e) { if (e.target === this) closeModal(); });
+const io = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fu').forEach(function(el) { io.observe(el); });
+</script>
+</body>
+</html>

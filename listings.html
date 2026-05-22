@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Browse Projects — PureOn</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="listings.css">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-mark"><i class="ti ti-bolt"></i></div><span class="nav-logo-text">Pure<span>On</span></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="listings.html" class="active">Browse Projects</a></li>
+      <li><a href="seller.html">List a Project</a></li>
+      <li><a href="buyer.html" class="nav-cta">Register</a></li>
+    </ul>
+    <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <h1 class="page-header-h1">Browse Solar Projects <em>Across India</em></h1>
+    <p class="page-header-p">Verified C&I and M&A listings. Updated regularly.</p>
+    <p class="page-header-note">Register to see exact capacity, tariff and full project details.</p>
+  </div>
+</div>
+
+<div class="filter-bar">
+  <div class="filter-bar-inner">
+    <select class="fsel" id="f-uc" onchange="applyFilters()">
+      <option value="">C&I and M&A</option>
+      <option value="ci">C&I — Buy/Sell Power</option>
+      <option value="ma">M&A — Project Acquisition</option>
+    </select>
+    <select class="fsel" id="f-mech" onchange="applyFilters()">
+      <option value="">All Mechanisms</option>
+      <option value="kusum">PM-KUSUM</option>
+      <option value="oa">Open Access</option>
+      <option value="seci">SECI</option>
+      <option value="state">State Tender</option>
+      <option value="psu">PSU (NTPC/NHPC)</option>
+    </select>
+    <select class="fsel" id="f-state" onchange="applyFilters()">
+      <option value="">All States</option>
+      <option>Maharashtra</option><option>Rajasthan</option><option>Madhya Pradesh</option>
+      <option>Gujarat</option><option>Karnataka</option><option>Tamil Nadu</option>
+      <option>Andhra Pradesh</option><option>Telangana</option>
+    </select>
+    <select class="fsel" id="f-stage" onchange="applyFilters()">
+      <option value="">All Stages</option>
+      <option>LOA</option><option>PPA</option><option>Land Identified</option>
+      <option>Land Acquired</option><option>Financial Closure</option><option>EPC</option><option>Operational</option>
+    </select>
+    <select class="fsel" id="f-size" onchange="applyFilters()">
+      <option value="">All Sizes</option>
+      <option value="small">Less than 10 MW</option>
+      <option value="mid">10 to 50 MW</option>
+      <option value="large">50 MW and above</option>
+    </select>
+    <button class="f-clear" onclick="clearFilters()">Clear filters</button>
+    <button class="f-mobile" onclick="openDrawer()"><i class="ti ti-adjustments-horizontal" style="font-size:13px;"></i>Filters</button>
+  </div>
+</div>
+
+<div class="results-bar">
+  <p class="results-count"><strong id="rCount">9</strong> projects found</p>
+  <div class="sort-row">Sort by <select><option>Latest</option><option>Size</option><option>Stage</option></select></div>
+</div>
+
+<div class="listings-body">
+  <div class="p-grid" id="pGrid">
+
+    <div class="pcard" data-uc="ma" data-mech="kusum" data-state="Maharashtra" data-stage="LOA" data-size="mid">
+      <div class="pc-top"><span class="pc-badge badge-kusum">PM-KUSUM · M&A</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Maharashtra</div><div class="pc-sub">Component C · MSEDCL</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">PM-KUSUM</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">LOA Received</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">10 – 50 MW</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ci" data-mech="oa" data-state="Rajasthan" data-stage="PPA" data-size="mid">
+      <div class="pc-top"><span class="pc-badge badge-ci">C&I · Open Access</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Rajasthan</div><div class="pc-sub">Open Access · Group Captive</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">Open Access</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">PPA Signed</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">10 – 50 MW</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">LOI date</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ma" data-mech="seci" data-state="Gujarat" data-stage="Land Acquired" data-size="large">
+      <div class="pc-top"><span class="pc-badge badge-seci">SECI · M&A</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Gujarat</div><div class="pc-sub">SECI · Tranche XIV</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">SECI</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">Land Acquired</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">50 MW and above</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ma" data-mech="kusum" data-state="Madhya Pradesh" data-stage="LOA" data-size="small">
+      <div class="pc-top"><span class="pc-badge badge-kusum">PM-KUSUM · M&A</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Madhya Pradesh</div><div class="pc-sub">Component C · MEDA</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">PM-KUSUM</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">LOA Received</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">Less than 10 MW</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ci" data-mech="state" data-state="Tamil Nadu" data-stage="PPA" data-size="mid">
+      <div class="pc-top"><span class="pc-badge badge-ci">C&I · Open Access</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Tamil Nadu</div><div class="pc-sub">TANGEDCO · Open Access</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">State Tender</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">PPA Signed</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">10 – 50 MW</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="nudge-card">
+      <i class="ti ti-lock nudge-icon"></i>
+      <p class="nudge-title">See full project details</p>
+      <p class="nudge-body">Register once to access exact capacity, tariff, LOI date, land and grid status.</p>
+      <a href="buyer.html" class="btn btn-orange">Register as Buyer</a>
+      <p class="nudge-note">One-time fee. Access all listings instantly.</p>
+    </div>
+
+    <div class="pcard" data-uc="ma" data-mech="psu" data-state="Andhra Pradesh" data-stage="Financial Closure" data-size="large">
+      <div class="pc-top"><span class="pc-badge badge-seci">PSU · M&A</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Andhra Pradesh</div><div class="pc-sub">NTPC Renewable</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">PSU (NTPC)</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">Financial Closure</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">50 MW and above</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ci" data-mech="seci" data-state="Karnataka" data-stage="LOA" data-size="large">
+      <div class="pc-top"><span class="pc-badge badge-ci">C&I · Hybrid</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Karnataka</div><div class="pc-sub">SECI Hybrid · Round 2</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">SECI Hybrid</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">LOA Received</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">50 MW and above</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+    <div class="pcard" data-uc="ma" data-mech="oa" data-state="Telangana" data-stage="LOA" data-size="mid">
+      <div class="pc-top"><span class="pc-badge badge-ma">M&A Asset</span><span class="pc-live"><span class="live-dot"></span>Live</span></div>
+      <div class="pc-body">
+        <div class="pc-loc">Telangana</div><div class="pc-sub">Operating Asset · TSSPDCL</div>
+        <div class="pc-row"><span class="pc-key">Mechanism</span><span class="pc-val">Open Access</span></div>
+        <div class="pc-row"><span class="pc-key">Stage</span><span class="pc-val">Operational</span></div>
+        <div class="pc-row"><span class="pc-key">Size range</span><span class="pc-val">10 – 50 MW</span></div>
+        <div class="pc-row"><span class="pc-key">Exact capacity</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Tariff</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Land status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+        <div class="pc-row"><span class="pc-key">Grid status</span><span class="pc-lock" onclick="openModal()"><i class="ti ti-lock" style="font-size:9px;"></i>Register</span></div>
+      </div>
+      <div class="pc-footer"><button class="pc-cta pc-cta-orange" onclick="openModal()"><i class="ti ti-lock" style="font-size:10px;margin-right:3px;"></i>Register to view</button><div class="pc-save"><i class="ti ti-bookmark"></i></div></div>
+    </div>
+
+  </div>
+  <div class="empty-state" id="emptyState">
+    <div class="empty-state-icon">🔍</div>
+    <p class="empty-state-title">No projects found</p>
+    <p class="empty-state-sub">Try removing a filter or browse all projects.</p>
+    <button onclick="clearFilters()" class="btn btn-outline">Clear Filters</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="footer-brand-logo">Pure<span>On</span></a><p class="footer-desc">India's solar project marketplace. C&I power trading and M&A project acquisition.</p></div>
+      <div class="footer-col"><h5>Platform</h5><a href="#">C&I Marketplace</a><a href="#">M&A Marketplace</a><a href="seller.html">List a Project</a><a href="buyer.html">Register</a></div>
+      <div class="footer-col"><h5>Asset Types</h5><a href="#">PM-KUSUM</a><a href="#">Open Access</a><a href="#">SECI Tenders</a><a href="#">Operating Assets</a></div>
+      <div class="footer-col"><h5>Contact</h5><a href="mailto:info@pureon.in">info@pureon.in</a><a href="#">+91 XXXXX XXXXX</a><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 PureOn. All rights reserved.</span><span>info@pureon.in</span></div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="regModal">
+  <div class="modal">
+    <button class="modal-x" onclick="closeModal()"><i class="ti ti-x"></i></button>
+    <div class="modal-icon"><i class="ti ti-lock"></i></div>
+    <p class="modal-title">Registered users only</p>
+    <p class="modal-body">PureOn is free to browse. Register once to access full project details across all listings.</p>
+    <div class="modal-btns">
+      <a href="buyer.html" class="modal-btn modal-btn-blue">Register as Buyer</a>
+      <a href="seller.html" class="modal-btn modal-btn-outline">Register as Seller</a>
+    </div>
+    <p class="modal-login">Already registered? <a href="#">Log In</a></p>
+  </div>
+</div>
+
+<div class="drawer-overlay" id="dOverlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="filterDrawer">
+  <div class="drawer-head"><span class="drawer-head-title">Filter Projects</span><button class="drawer-x" onclick="closeDrawer()"><i class="ti ti-x"></i></button></div>
+  <div class="drawer-group"><label>Use Case</label><select onchange="document.getElementById('f-uc').value=this.value;applyFilters()"><option value="">C&I and M&A</option><option value="ci">C&I</option><option value="ma">M&A</option></select></div>
+  <div class="drawer-group"><label>Mechanism</label><select onchange="document.getElementById('f-mech').value=this.value;applyFilters()"><option value="">All</option><option value="kusum">PM-KUSUM</option><option value="oa">Open Access</option><option value="seci">SECI</option><option value="state">State Tender</option><option value="psu">PSU</option></select></div>
+  <div class="drawer-group"><label>State</label><select onchange="document.getElementById('f-state').value=this.value;applyFilters()"><option value="">All</option><option>Maharashtra</option><option>Rajasthan</option><option>Madhya Pradesh</option><option>Gujarat</option><option>Karnataka</option><option>Tamil Nadu</option><option>Andhra Pradesh</option><option>Telangana</option></select></div>
+  <div class="drawer-group"><label>Stage</label><select onchange="document.getElementById('f-stage').value=this.value;applyFilters()"><option value="">All</option><option>LOA</option><option>PPA</option><option>Land Identified</option><option>Land Acquired</option><option>Financial Closure</option><option>EPC</option><option>Operational</option></select></div>
+  <div class="drawer-group"><label>Size</label><select onchange="document.getElementById('f-size').value=this.value;applyFilters()"><option value="">All</option><option value="small">Less than 10 MW</option><option value="mid">10 to 50 MW</option><option value="large">50 MW and above</option></select></div>
+  <button class="drawer-apply" onclick="closeDrawer()">Apply Filters</button>
+</div>
+
+<script>
+function openModal() { document.getElementById('regModal').classList.add('open'); }
+function closeModal() { document.getElementById('regModal').classList.remove('open'); }
+document.getElementById('regModal').addEventListener('click', function(e) { if (e.target === this) closeModal(); });
+function openDrawer() { document.getElementById('filterDrawer').classList.add('open'); document.getElementById('dOverlay').classList.add('open'); }
+function closeDrawer() { document.getElementById('filterDrawer').classList.remove('open'); document.getElementById('dOverlay').classList.remove('open'); }
+function applyFilters() {
+  var uc = document.getElementById('f-uc').value;
+  var m = document.getElementById('f-mech').value;
+  var s = document.getElementById('f-state').value;
+  var st = document.getElementById('f-stage').value;
+  var sz = document.getElementById('f-size').value;
+  var cards = document.querySelectorAll('.pcard');
+  var v = 0;
+  cards.forEach(function(c) {
+    var show = (!uc || c.dataset.uc === uc) && (!m || c.dataset.mech === m) && (!s || c.dataset.state === s) && (!st || c.dataset.stage.toLowerCase().indexOf(st.toLowerCase()) !== -1) && (!sz || c.dataset.size === sz);
+    c.style.display = show ? '' : 'none';
+    if (show) v++;
+  });
+  document.getElementById('rCount').textContent = v;
+  document.getElementById('emptyState').style.display = v === 0 ? 'block' : 'none';
+  document.querySelector('.nudge-card').style.display = v > 0 ? 'flex' : 'none';
+  ['f-uc','f-mech','f-state','f-stage','f-size'].forEach(function(id) { var el = document.getElementById(id); if (el) el.classList.toggle('active', el.value !== ''); });
+}
+function clearFilters() {
+  ['f-uc','f-mech','f-state','f-stage','f-size'].forEach(function(id) { var el = document.getElementById(id); if (el) { el.value = ''; el.classList.remove('active'); } });
+  applyFilters();
+}
+</script>
+</body>
+</html>
